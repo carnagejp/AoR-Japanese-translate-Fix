@@ -19,9 +19,10 @@
 
 ## 導入方法
 
-1. `AoR_日本語化パッチ_v5.5` フォルダを、ゲーム本体の exe と同じ階層に置く
-2. フォルダ内の `install.bat` を実行
-3. ゲーム内の言語設定を「日本語」にして起動
+1. [Releases](https://github.com/carnagejp/AoR-Japanese-translate-Fix/releases/latest) から `AoR_Japanese_Patch_v5.5.zip` をダウンロードして展開する
+2. 中の `AoR_日本語化パッチ_v5.5` フォルダを、ゲーム本体の exe と同じ階層に置く
+3. フォルダ内の `install.bat` を実行
+4. ゲーム内の言語設定を「日本語」にして起動
 
 詳しくは `はじめにお読みください.txt` を参照してください。
 
