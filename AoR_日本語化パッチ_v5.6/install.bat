@@ -4,7 +4,7 @@ set "PATCHDIR=%~dp0"
 for %%I in ("%PATCHDIR%..") do set "GAMEROOT=%%~fI"
 
 echo ============================================================
-echo AoR Japanese Retranslation Patch v5.5
+echo AoR Japanese Retranslation Patch v5.6
 echo (このフォルダをゲーム本体のexeと同じフォルダに置いて実行してください)
 echo ============================================================
 echo Patch folder : %PATCHDIR%
@@ -29,7 +29,7 @@ if not exist "%PATCHDIR%patch_data.bin.gz" goto :err_missing
 where powershell >nul 2>&1
 if errorlevel 1 goto :err_nops
 
-rem ---- 今のファイルが 1.40c の無改造版か、このパッチの導入済みかを確認 ----
+rem ---- 今のファイルが 1.40d の無改造版か、このパッチの導入済みかを確認 ----
 echo 今の resources.assets を確認しています...
 powershell -NoProfile -ExecutionPolicy Bypass -File "%PATCHDIR%check_state.ps1" -DataDir "!DATADIR!" -PatchDir "%PATCHDIR%."
 set "STATE=!errorlevel!"
@@ -96,7 +96,7 @@ pause
 exit /b 1
 
 :err_version
-echo [ERROR] 元の resources.assets がこのパッチの対象バージョン（1.40c の無改造版）と一致しません。
+echo [ERROR] 元の resources.assets がこのパッチの対象バージョン（1.40d の無改造版）と一致しません。
 echo ゲームの版が違うか、以前の版のパッチや別の改造が入っている可能性があります。
 echo ゲームのファイルは変更していません。
 echo Steamの「ゲームファイルの整合性を確認」で元に戻してから、
@@ -114,7 +114,7 @@ pause
 exit /b 1
 
 :err_backup
-echo [ERROR] バックアップ（resources.assets.bak）が無いか、1.40c の無改造版ではありません。
+echo [ERROR] バックアップ（resources.assets.bak）が無いか、1.40d の無改造版ではありません。
 echo ゲームのファイルは変更していません。
 echo Steamの「ゲームファイルの整合性を確認」で元に戻してから、もう一度実行してください。
 pause
